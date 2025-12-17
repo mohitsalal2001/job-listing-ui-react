@@ -1,0 +1,130 @@
+*{
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+} 
+html,body{
+  height: 100%;
+  width: 100%;
+}
+.parent{
+  min-height: 100vh;
+  width: 100%;
+  background-color: #dadada;
+  padding-left:25px;
+  padding-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  /* justify-content: space-bee ; */
+  
+}
+.card{
+  height: 380px;
+  width: 280px;
+  background-color: #fff;
+  border: 4px solid black;
+  border-radius: 30px;
+  padding: 30px;
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;  
+}
+.card.top{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.top img{
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  border: 1px solid black;
+  padding: 2px;
+}
+.top{
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 45px;
+  align-items: center;
+  padding: 2px 6px;
+}
+.top button{
+    display: flex;
+    align-items: center;
+    border: 1px solid #999;
+    padding: 4px 8px;
+    font-size: 14px ;
+    height: 25px;
+    border-radius: 5px;
+    gap: 3px;
+    background-color: transparent;
+    color: #999;
+    transition: 0.3s;
+}
+.center h3{
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.center h3 span{
+  font-size: 10px;
+  font-weight: 400;
+  color: #999;
+}
+.center h2{
+  font-size: 20px;
+}
+.center .tag{
+    display: flex;
+    gap: 10px;
+}
+.center .tag h4{
+  margin-top: 12px;
+  font-size: 11px;
+  font-weight: 500;
+  background-color: #dadada;
+  padding: 3px 3px;
+  border-radius: 5px;
+  color: black;
+}
+.center{
+  margin-bottom: 65px;
+  padding: 3px 5px ;
+}
+
+.bottom{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 2px solid #dadada;
+  padding-top: 20px;
+}
+.bottom button{
+  display: flex;
+    align-items: center;
+    border: 1px solid #999;
+    padding: 5px 10px;
+    font-size: 14px ;
+    height: 28px;
+    border-radius: 5px;
+    gap: 3px;
+    background-color: black;
+    color: white;
+    transition: 0.2s;
+}
+.card:hover{
+  filter: drop-shadow(2px 2px 15px #111);
+  transition: 0.3s;
+  
+}
+.top button:hover{
+  background-color: white;
+  color: black;
+}
+.bottom button:hover{
+  background-color: white;
+  color: black;
+  font-weight: bold;
+}
